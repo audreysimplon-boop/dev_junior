@@ -1,0 +1,49 @@
+h1{
+    color:red;
+    font-size:2rem
+}
+
+
+p{
+    color:blue;
+}
+
+
+h3{
+    color:green;
+}
+
+
+ul{
+    color:yellowgreen
+}
+
+
+a{
+    color:red;
+    text-decoration: none;
+    background-color: aqua;
+}
+
+#monprofil{
+    background-color: rgb(108, 165, 42);
+    width: 30%;
+    height: 40px;
+}
+
+section ul{
+    background-color: bisque;
+}
+
+.codjo{
+    color:gainsboro;
+    text-decoration:overline dashed blueviolet;
+    text-aline:right;
+    background-color: black;
+    width: 25%;
+    height: 50px;
+    position:relative;
+    justify-content: center;
+    left:50%;
+    overflow: hidden;
+}
